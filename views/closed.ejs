@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Express Routing App</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="closed-message">
+                <h1>🕒 We're Currently Closed</h1>
+                <p>Thank you for visiting our website! Unfortunately, our services are only available during business hours.</p>
+                
+                <div class="time-info">
+                    <h2>Current Information</h2>
+                    <p><strong>Current Time:</strong> <%= currentTime %></p>
+                    <p><strong>Current Day:</strong> <%= day %></p>
+                    <p><strong>Current Hour:</strong> <%= hour %>:00</p>
+                </div>
+                
+                <h2>Business Hours</h2>
+                <p><strong>Monday - Friday:</strong> 9:00 AM - 5:00 PM</p>
+                <p><strong>Saturday - Sunday:</strong> Closed</p>
+                
+                <p>Please visit us during our business hours to access our website and services. We look forward to serving you!</p>
+                
+                <div style="margin-top: 2rem;">
+                    <h3>Need to reach us outside business hours?</h3>
+                    <p>Email us at: <strong>info@expressapp.com</strong></p>
+                    <p>We'll respond to your inquiry during our next business day.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <%= new Date().getFullYear() %> Express Routing App. Available Monday-Friday, 9 AM - 5 PM.</p>
+        </div>
+    </footer>
+</body>
+</html>

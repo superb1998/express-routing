@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Express Routing App</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">Express App</div>
+                <ul class="nav-links">
+                    <li><a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">Home</a></li>
+                    <li><a href="/services" class="<%= currentPage === 'services' ? 'active' : '' %>">Our Services</a></li>
+                    <li><a href="/contact" class="<%= currentPage === 'contact' ? 'active' : '' %>">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="content-card">
+                <h1>Our Services</h1>
+                <p>We offer a comprehensive range of professional services designed to help your business thrive in today's competitive market. Our expert team is committed to delivering exceptional results tailored to your specific needs.</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Web Development</h3>
+                        <p>Custom web applications built with modern technologies. From simple websites to complex enterprise solutions, we've got you covered.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Digital Marketing</h3>
+                        <p>Comprehensive digital marketing strategies to boost your online presence and reach your target audience effectively.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Consulting</h3>
+                        <p>Expert business consulting to help optimize your operations, improve efficiency, and drive sustainable growth.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Technical Support</h3>
+                        <p>24/7 technical support to ensure your systems run smoothly and your business operations remain uninterrupted.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Data Analytics</h3>
+                        <p>Transform your data into actionable insights with our advanced analytics and reporting solutions.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <h3>Cloud Solutions</h3>
+                        <p>Secure and scalable cloud infrastructure solutions to modernize your business operations.</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <h2>Interested in Our Services?</h2>
+                    <p>Contact us today to discuss how we can help your business achieve its goals.</p>
+                    <a href="/contact" class="btn">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <%= new Date().getFullYear() %> Express Routing App. Available Monday-Friday, 9 AM - 5 PM.</p>
+        </div>
+    </footer>
+</body>
+</html>

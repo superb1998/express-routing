@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Express Routing App</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">Express App</div>
+                <ul class="nav-links">
+                    <li><a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">Home</a></li>
+                    <li><a href="/services" class="<%= currentPage === 'services' ? 'active' : '' %>">Our Services</a></li>
+                    <li><a href="/contact" class="<%= currentPage === 'contact' ? 'active' : '' %>">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="content-card">
+                <h1>Welcome to Our Company</h1>
+                <p>We're glad you're here! Our company has been providing exceptional services to our clients for over a decade. We specialize in delivering high-quality solutions that meet your business needs.</p>
+                
+                <h2>What We Do</h2>
+                <p>Our team of experienced professionals is dedicated to helping businesses grow and succeed. We offer a comprehensive range of services designed to streamline your operations and maximize your potential.</p>
+                
+                <h2>Why Choose Us?</h2>
+                <p>With years of experience in the industry, we understand what it takes to deliver results. Our commitment to excellence and customer satisfaction has made us a trusted partner for businesses of all sizes.</p>
+                
+                <h2>Our Mission</h2>
+                <p>To provide innovative solutions that empower businesses to achieve their goals while maintaining the highest standards of quality and professionalism.</p>
+                
+                <p style="text-align: center; margin-top: 2rem;">
+                    <strong>Ready to get started? <a href="/contact" style="color: #667eea;">Contact us today</a> to learn more about how we can help your business succeed.</strong>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <%= new Date().getFullYear() %> Express Routing App. Available Monday-Friday, 9 AM - 5 PM.</p>
+        </div>
+    </footer>
+</body>
+</html>
